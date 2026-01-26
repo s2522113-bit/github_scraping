@@ -31,7 +31,7 @@ for repo in sample_repos:
         (repo["name"], repo["language"], repo["stars"])
     )
     conn.commit()
-    time.sleep(1)  # 課題ルール：リクエスト間隔
+    time.sleep(1)
 
 # DB確認
 print("\n=== 保存したデータ確認 ===\n")
